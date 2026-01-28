@@ -4,6 +4,12 @@ Number Snake Generator v1 is a Python desktop application for creating education
 This repository contains the full source code, allowing you to generate step-by-step solvable puzzles, customize difficulty, preview grids live, and export puzzles in PDF or JPG formats for classrooms, homework, or personal practice.
 
 ------------------------------------------------------------
+🌟 SCREENSHOT
+------------------------------------------------------------
+
+<img alt="Number Snake Generator Main Interface" src="https://github.com/rogers-cyber/NumberSnakeGenerator/blob/main/NumberSnakeGenerator.jpg" />
+
+------------------------------------------------------------
 🌟 FEATURES
 ------------------------------------------------------------
 
@@ -135,3 +141,4 @@ Website: https://matetools.gumroad.com
 Distributed as commercial source code.  
 You may use it for personal or educational projects.  
 Redistribution, resale, or rebranding as a competing product is not allowed.
+
